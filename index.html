@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecurePass - Password Strength Checker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<header>
+    <nav>
+        <h2>🔐 SecurePass</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#how">How It Works</a></li>
+            <li><a href="#tips">Security Tips</a></li>
+            <li><a href="#faq">FAQ</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+
+
+<!-- Hero Section -->
+
+<section id="home" class="hero">
+
+    <div class="hero-content">
+
+        <h1>
+            Create Strong Passwords.
+            <br>
+            Protect Your Digital Life.
+        </h1>
+
+        <p>
+            Analyze your password strength instantly with our
+            secure browser-based password checker.
+            Your password never leaves your device.
+        </p>
+
+
+        <a href="#checker" class="btn">
+            Check Password
+        </a>
+
+    </div>
+
+</section>
+
+
+
+
+<!-- Password Checker -->
+
+<section id="checker">
+
+<div class="container">
+
+<h1>🔐 Password Strength Checker</h1>
+
+
+<div class="password-box">
+
+<input 
+type="password"
+id="password"
+placeholder="Enter your password">
+
+
+<button id="togglePassword">
+👁
+</button>
+
+</div>
+
+
+
+<div class="progress">
+
+<div id="strengthBar"></div>
+
+</div>
+
+
+<h3 id="strengthText">
+Strength: -
+</h3>
+
+
+
+<ul class="rules">
+
+<li id="length">
+❌ At least 8 characters
+</li>
+
+
+<li id="uppercase">
+❌ Uppercase Letter
+</li>
+
+
+<li id="lowercase">
+❌ Lowercase Letter
+</li>
+
+
+<li id="number">
+❌ Number
+</li>
+
+
+<li id="special">
+❌ Special Character
+</li>
+
+</ul>
+
+
+
+<button id="generate">
+Generate Strong Password
+</button>
+
+
+<button id="copy">
+Copy Password
+</button>
+
+
+</div>
+
+</section>
+
+
+
+
+
+<!-- Features -->
+
+<section id="features">
+
+
+<h1>
+Why Use SecurePass?
+</h1>
+
+
+<div class="cards">
+
+
+<div class="card">
+
+<h2>⚡ Real-Time Analysis</h2>
+
+<p>
+Instantly analyze password security while typing.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>🛡 Security Rules</h2>
+
+<p>
+Checks length, characters, numbers and symbols.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>🎲 Password Generator</h2>
+
+<p>
+Generate strong random passwords instantly.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>🔒 Privacy First</h2>
+
+<p>
+Passwords are processed only in your browser.
+</p>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+
+
+<!-- How It Works -->
+
+
+<section id="how">
+
+
+<h1>
+How It Works
+</h1>
+
+
+<div class="steps">
+
+
+<div>
+<h2>1</h2>
+<p>Enter Password</p>
+</div>
+
+
+<div>
+<h2>2</h2>
+<p>Security Analysis</p>
+</div>
+
+
+<div>
+<h2>3</h2>
+<p>Strength Result</p>
+</div>
+
+
+<div>
+<h2>4</h2>
+<p>Improve Password</p>
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<!-- Security Tips -->
+
+
+<section id="tips">
+
+
+<h1>
+Password Security Tips
+</h1>
+
+
+<ul>
+
+<li>
+✔ Use at least 12 characters
+</li>
+
+<li>
+✔ Avoid names and personal information
+</li>
+
+<li>
+✔ Never reuse passwords
+</li>
+
+<li>
+✔ Enable Multi-Factor Authentication
+</li>
+
+<li>
+✔ Use a password manager
+</li>
+
+
+</ul>
+
+
+</section>
+
+
+
+
+
+
+<!-- FAQ -->
+
+
+<section id="faq">
+
+
+<h1>
+Frequently Asked Questions
+</h1>
+
+
+<div class="faq">
+
+
+<h3>
+Is my password stored?
+</h3>
+
+<p>
+No. Password checking happens locally in your browser.
+</p>
+
+
+
+<h3>
+What makes a password strong?
+</h3>
+
+<p>
+A strong password has length, complexity and uniqueness.
+</p>
+
+
+
+<h3>
+Can I use generated passwords?
+</h3>
+
+<p>
+Yes. Generated passwords are random and harder to guess.
+</p>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<!-- Footer -->
+
+
+<footer>
+
+<h2>
+🔐 SecurePass
+</h2>
+
+
+<p>
+Cybersecurity project built using HTML, CSS and JavaScript
+</p>
+
+
+<p>
+© 2026 SecurePass. All Rights Reserved.
+</p>
+
+
+</footer>
+
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
